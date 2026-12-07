@@ -11,16 +11,16 @@ I'm a master's student in Artificial Intelligence at the School of Mechatronical
 
 ## Publications
 
-| Work | Venue | Resources |
-| --- | --- | --- |
-| [FalconDet](https://doi.org/10.1016/j.patcog.2026.115037) | Pattern Recognition, 2027 · CAS Q1 · IF 9.1 | [Code](https://github.com/fengyanzi/FalconDet) |
-| [MCDet](https://doi.org/10.1016/j.patcog.2026.114977) | Pattern Recognition, 2027 · CAS Q1 · IF 9.1 | [Code](https://github.com/CastleChen339/MCDet) |
-| [Inf-Dehaze](https://openaccess.thecvf.com/content/CVPR2026F/papers/Yan_Inf-Dehaze_Beyond_GPU_Memory_Constraints_for_Ultra-High-Resolution_Image_Dehazing_CVPRF_2026_paper.pdf) | IEEE/CVF Conference on Computer Vision and Pattern Recognition Findings (CVPR Findings), 2026 | [Code](https://github.com/fengyanzi/Inf-Dehaze) |
-| [DCH-Net](https://doi.org/10.1016/j.patcog.2026.113956) | Pattern Recognition, 2026 · CAS Q1 · IF 9.1 | [Project](https://github.com/fengyanzi/DCH-Net) · [SHD-25](https://huggingface.co/datasets/fengyanzi/SHD25) |
-| [Mitigating Texture Bias](https://ieeexplore.ieee.org/document/10912673) | IEEE Transactions on Geoscience and Remote Sensing (TGRS), 2025 · CAS Q1 · IF 9.4 | [Code](https://github.com/fengyanzi/FAT) · [RSSR25](https://huggingface.co/datasets/fengyanzi/RSSR25) |
-| [Tokenize Image Patches (DehazeXL)](https://openaccess.thecvf.com/content/CVPR2025/html/Chen_Tokenize_Image_Patches_Global_Context_Fusion_for_Effective_Haze_Removal_CVPR_2025_paper.html) | IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2025 · CCF A | [Code](https://github.com/fengyanzi/DehazingAttributionMap) |
-| [Attention in Focus](https://doi.org/10.1109/ICCSSE63803.2024.10823881) | IEEE International Conference on Control Science and Systems Engineering (ICCSSE), 2024 | |
-| [MRF-Net](https://doi.org/10.1109/TGRS.2024.3474711) | IEEE Transactions on Geoscience and Remote Sensing (TGRS), 2024 · CAS Q1 · IF 9.4 | [Code](https://github.com/fengyanzi/MRF-Net) |
+| Topic | Paper | Code | Publication |
+| :---: | :---: | :---: | :---: |
+| Dim object detection | [FalconDet: A trajectory-aware spatiotemporal framework for dim moving object detection](https://doi.org/10.1016/j.patcog.2026.115037) | [![GitHub Repo stars](https://img.shields.io/github/stars/fengyanzi/FalconDet?style=social)](https://github.com/fengyanzi/FalconDet) | Pattern Recognition, 2027 · CAS Q1 · IF 9.1 |
+| Dim object detection | [MCDet: A motion-centric spatiotemporal framework for dim moving object detection](https://doi.org/10.1016/j.patcog.2026.114977) | [![GitHub Repo stars](https://img.shields.io/github/stars/CastleChen339/MCDet?style=social)](https://github.com/CastleChen339/MCDet) | Pattern Recognition, 2027 · CAS Q1 · IF 9.1 |
+| Dehazing | [Inf-Dehaze: Beyond GPU Memory Constraints for Ultra-High-Resolution Image Dehazing](https://openaccess.thecvf.com/content/CVPR2026F/papers/Yan_Inf-Dehaze_Beyond_GPU_Memory_Constraints_for_Ultra-High-Resolution_Image_Dehazing_CVPRF_2026_paper.pdf) | [![GitHub Repo stars](https://img.shields.io/github/stars/fengyanzi/Inf-Dehaze?style=social)](https://github.com/fengyanzi/Inf-Dehaze) | IEEE/CVF Conference on Computer Vision and Pattern Recognition Findings (CVPR Findings), 2026 |
+| Hyperspectral detection | [DCH-Net: A hyperspectral object detection network with differential convolution and spectral gradient fusion](https://doi.org/10.1016/j.patcog.2026.113956) | [![GitHub Repo stars](https://img.shields.io/github/stars/fengyanzi/DCH-Net?style=social)](https://github.com/fengyanzi/DCH-Net) · [SHD-25](https://huggingface.co/datasets/fengyanzi/SHD25) | Pattern Recognition, 2026 · CAS Q1 · IF 9.1 |
+| Super-resolution | [Mitigating Texture Bias: A Remote Sensing Super-Resolution Method Focusing on High-Frequency Texture Reconstruction](https://ieeexplore.ieee.org/document/10912673) | [![GitHub Repo stars](https://img.shields.io/github/stars/fengyanzi/FAT?style=social)](https://github.com/fengyanzi/FAT) · [RSSR25](https://huggingface.co/datasets/fengyanzi/RSSR25) | IEEE Transactions on Geoscience and Remote Sensing (TGRS), 2025 · CAS Q1 · IF 9.4 |
+| Dehazing | [Tokenize Image Patches: Global Context Fusion for Effective Haze Removal in Large Images](https://openaccess.thecvf.com/content/CVPR2025/html/Chen_Tokenize_Image_Patches_Global_Context_Fusion_for_Effective_Haze_Removal_CVPR_2025_paper.html) | [![GitHub Repo stars](https://img.shields.io/github/stars/fengyanzi/DehazingAttributionMap?style=social)](https://github.com/fengyanzi/DehazingAttributionMap) | IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2025 · CCF A |
+| Super-resolution | [Attention in Focus: Transformer-Powered Super-Resolution for Advanced Remote Sensing](https://doi.org/10.1109/ICCSSE63803.2024.10823881) | — | IEEE International Conference on Control Science and Systems Engineering (ICCSSE), 2024 |
+| Thin-cloud removal | [MRF-Net: An Infrared Remote Sensing Image Thin Cloud Removal Method With the Intra-Inter Coherent Constraint](https://doi.org/10.1109/TGRS.2024.3474711) | [![GitHub Repo stars](https://img.shields.io/github/stars/fengyanzi/MRF-Net?style=social)](https://github.com/fengyanzi/MRF-Net) | IEEE Transactions on Geoscience and Remote Sensing (TGRS), 2024 · CAS Q1 · IF 9.4 |
 
 ## Open-source Projects
 
